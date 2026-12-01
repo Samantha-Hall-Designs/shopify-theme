@@ -14,14 +14,6 @@
     "announcement-bar": {
       "type": "announcement-bar",
       "blocks": {
-        "announcement_RB7zAP": {
-          "type": "announcement",
-          "settings": {
-            "text": "Free Mystery Gift Ends on Tuesday 1st December at Midnight! Grab Yours Now!",
-            "link": "",
-            "uk_only": false
-          }
-        },
         "announcement-bar-0": {
           "type": "announcement",
           "settings": {
@@ -40,7 +32,6 @@
         }
       },
       "block_order": [
-        "announcement_RB7zAP",
         "announcement-bar-0",
         "announcement_bmwVW9"
       ],
