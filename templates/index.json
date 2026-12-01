@@ -15,23 +15,6 @@
     },
     "179545982436fc6f74": {
       "type": "_blocks",
-      "blocks": {
-        "ai_gen_block_ee2c937_86rpK7": {
-          "type": "ai_gen_block_ee2c937",
-          "settings": {
-            "heading": "Free Mystery Gift Ends on Tuesday 1st December!",
-            "end_datetime": "2026-12-01T23:59:59",
-            "desktop_width_percent": 100,
-            "vertical_padding": 6,
-            "background_color": "#F3F3F3",
-            "text_color": "#121212"
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "ai_gen_block_ee2c937_86rpK7"
-      ],
       "settings": {}
     },
     "collection_list_YMGK8k": {
@@ -77,25 +60,56 @@
     },
     "1795460807e83e48b9": {
       "type": "_blocks",
+      "settings": {}
+    },
+    "image_banner_b4jYkQ": {
+      "type": "image-banner",
       "blocks": {
-        "ai_gen_block_bb4a356_RmJrHV": {
-          "type": "ai_gen_block_bb4a356",
+        "heading_Cj6rTD": {
+          "type": "heading",
           "settings": {
-            "image": "shopify://shop_images/Black_friday_tiered_promo_1.jpg",
-            "image_alt": "",
-            "image_link": "",
-            "caption": "",
-            "image_ratio": "natural",
-            "caption_alignment": "left",
-            "desktop_width_percent": 90
-          },
-          "blocks": {}
+            "heading": "3 for 2 on Stocking Fillers",
+            "heading_size": "h1"
+          }
+        },
+        "text_d6R9L3": {
+          "type": "text",
+          "settings": {
+            "text": "Shop pencils, rulers, sticky notes and much more!",
+            "text_style": "body"
+          }
+        },
+        "buttons_eTWjGG": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Shop Stocking Fillers",
+            "button_link_1": "shopify://collections/3-for-2-on-stocking-fillers",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
         }
       },
       "block_order": [
-        "ai_gen_block_bb4a356_RmJrHV"
+        "heading_Cj6rTD",
+        "text_d6R9L3",
+        "buttons_eTWjGG"
       ],
-      "settings": {}
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/20250805_Sam_02_042.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "color_scheme": "scheme-1",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true
+      }
     },
     "featured_collection_KMx84w": {
       "type": "featured-collection",
@@ -612,6 +626,7 @@
     "179545982436fc6f74",
     "collection_list_YMGK8k",
     "1795460807e83e48b9",
+    "image_banner_b4jYkQ",
     "featured_collection_KMx84w",
     "17954601305904c933",
     "collection_list_qbEdxB",
