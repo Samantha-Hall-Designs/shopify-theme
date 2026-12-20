@@ -68,6 +68,14 @@
     "announcement_bar_FgXK83": {
       "type": "announcement-bar",
       "blocks": {
+        "announcement_7dK3Nj": {
+          "type": "announcement",
+          "settings": {
+            "text": "I am on annual leave until the 2nd of January. All orders placed between now and then will be posted after the 2nd.",
+            "link": "",
+            "uk_only": false
+          }
+        },
         "announcement_RwrM86": {
           "type": "announcement",
           "disabled": true,
@@ -88,6 +96,7 @@
         }
       },
       "block_order": [
+        "announcement_7dK3Nj",
         "announcement_RwrM86",
         "announcement_aQHBAF"
       ],
