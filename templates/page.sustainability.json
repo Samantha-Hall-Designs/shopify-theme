@@ -106,13 +106,13 @@
         "height": "small",
         "desktop_image_width": "small",
         "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
         "desktop_content_position": "top",
         "desktop_content_alignment": "left",
-        "content_layout": "no-overlap",
+        "mobile_content_alignment": "left",
         "section_color_scheme": "",
         "color_scheme": "",
-        "image_behavior": "none",
-        "mobile_content_alignment": "left",
         "padding_top": 36,
         "padding_bottom": 36
       }
@@ -284,13 +284,13 @@
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
         "desktop_content_position": "top",
         "desktop_content_alignment": "left",
-        "content_layout": "no-overlap",
+        "mobile_content_alignment": "left",
         "section_color_scheme": "",
         "color_scheme": "",
-        "image_behavior": "none",
-        "mobile_content_alignment": "left",
         "padding_top": 36,
         "padding_bottom": 36
       }
@@ -332,32 +332,43 @@
     "multicolumn_dpwVWF": {
       "type": "multicolumn",
       "blocks": {
+        "column_nyVNXM": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/8_decent_work.jpg",
+            "title": "",
+            "text": "<ul><li>Supporting local, independent makers in Sussex</li><li>Keeping skilled making, sewing, laser-cutting, and British design expertise alive right here in the UK</li><li>Ensuring income, skills, and opportunities stay within the local creative community through long-term collaborations</li></ul>",
+            "link_label": "",
+            "link": ""
+          }
+        },
         "column_hnUNRg": {
           "type": "column",
           "settings": {
-            "image": "shopify://shop_images/SDG_15.jpg",
+            "image": "shopify://shop_images/15_life_on_land.jpg",
             "title": "",
-            "text": "<p>Our business practices align with the UN Sustainable Development Goal 15, focusing on protecting life on land:</p><ul><li>Sourcing raw materials from FSC-managed forests</li><li>Using responsibly sourced cotton for textile products</li><li>Saving energy and reducing waste across operations</li><li>Exploring partnerships with Forestry England to support tree planting</li><li>Working to establish wild areas that encourage biodiversity</li></ul><p>We understand that the wellbeing of pets and wildlife is intrinsically linked to the health of our planet.</p>",
+            "text": "<ul><li>Sourcing raw materials from FSC-managed forests</li><li>Using responsibly sourced cotton for textile products</li><li>Saving energy and reducing waste across operations</li><li>Exploring partnerships with Forestry England to support tree planting</li><li>Working to establish wild areas that encourage biodiversity</li></ul>",
             "link_label": "",
             "link": ""
           }
         }
       },
       "block_order": [
+        "column_nyVNXM",
         "column_hnUNRg"
       ],
       "name": "t:sections.multicolumn.presets.name",
       "settings": {
-        "title": "<strong>Committed to SDG 15: Life on Land</strong>",
+        "title": "<strong>Committed to the Sustainable Development Goals</strong>",
         "heading_size": "h1",
         "heading_align": "center",
         "image_width": "half",
         "image_ratio": "adapt",
+        "button_label": "Find out more here",
+        "button_link": "https://sdgs.un.org/goals/goal15",
         "columns_desktop": 2,
         "column_alignment": "center",
         "background_style": "primary",
-        "button_label": "Find out more here",
-        "button_link": "https://sdgs.un.org/goals/goal15",
         "color_scheme": "",
         "columns_mobile": "1",
         "swipe_on_mobile": false,
@@ -440,15 +451,15 @@
       "settings": {
         "image_height": "medium",
         "desktop_image_width": "medium",
+        "image_layout": "alternate-left",
         "heading_size": "h1",
         "text_style": "body",
         "button_style": "secondary",
         "desktop_content_position": "middle",
         "desktop_content_alignment": "left",
-        "image_layout": "alternate-left",
+        "mobile_content_alignment": "left",
         "section_color_scheme": "",
         "row_color_scheme": "",
-        "mobile_content_alignment": "left",
         "padding_top": 36,
         "padding_bottom": 36
       }
