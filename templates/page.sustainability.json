@@ -365,7 +365,7 @@
         "image_width": "half",
         "image_ratio": "adapt",
         "button_label": "Read more about the SGDs",
-        "button_link": "",
+        "button_link": "https://sdgs.un.org/goals",
         "columns_desktop": 2,
         "column_alignment": "center",
         "background_style": "primary",
